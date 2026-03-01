@@ -1,0 +1,306 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ShymphonyCraft</title>
+    <link rel="icon" type="image/png" href="assets/images/favikon.png">
+    <link rel="stylesheet" href="assets/css/style.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div id="loadingScreen" class="loading-screen">
+        <div class="loading-dots">
+            <span></span>
+            <span></span>
+            <span></span>
+        </div>
+    </div>
+
+    <!-- Navigation Menu -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo">
+                <img src="assets/images/Story_do_Instagram_Enquete_para_Loja_Feminino_Verde__1_-removebg-preview.png" alt="Logo" class="logo-img">
+            </div>
+            <ul class="nav-menu">
+                <li><a href="#home" class="nav-link active">Home</a></li>
+                <li><a href="#sobre" class="nav-link">Sobre</a></li>
+                <li><a href="html/planos.html" class="nav-link">Preços</a></li>
+                <li><a href="html/planos.html#contato" class="nav-link">Contato</a></li>
+            </ul>
+            <div class="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Galaxy Background -->
+    <canvas id="galaxyCanvas" class="galaxy-canvas"></canvas>
+
+    <!-- Floating stars overlay -->
+    <div class="floating-stars-container"></div>
+
+    <!-- Home Section with 3D Carousel -->
+    <section id="home" class="home-section">
+        <div class="carousel-3d-container">
+            <h1 class="carousel-title">Páginas Web <span style="color: #f1c40f;">Profissionais</span></h1>
+            <div class="carousel-3d-inner">
+                <div class="carousel-3d-track">
+                    <div class="carousel-3d-item">
+                        <img src="assets/images/landingpage2.png" alt="Landing Page 1">
+                    </div>
+                    <div class="carousel-3d-item">
+                        <img src="assets/images/landingpage3.png" alt="Landing Page 2">
+                    </div>
+                    <div class="carousel-3d-item">
+                        <img src="assets/images/landingpage4.png" alt="Landing Page 3">
+                    </div>
+                    <div class="carousel-3d-item">
+                        <img src="assets/images/landingpage5.png" alt="Landing Page 4">
+                    </div>
+                    <div class="carousel-3d-item">
+                        <img src="assets/images/landingpage6.png" alt="Landing Page 5">
+                    </div>
+                </div>
+            </div>
+            <div class="carousel-3d-controls">
+                <button class="carousel-3d-btn prev-btn" id="prevBtn3D">← Anterior</button>
+                <button class="carousel-3d-btn next-btn" id="nextBtn3D">Seguinte →</button>
+            </div>
+            
+            <!-- CTA Content -->
+            <div class="cta-content">
+                <div class="cta-text">
+                    <h2>Sua loja vendendo mais.<br>Simples assim.</h2>
+                </div>
+                <div class="cta-buttons">
+                    <button type="button" class="cta-btn cta-btn-whatsapp">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="currentColor">
+                            <path d="M.057 24l1.687-6.163c-1.041-1.804-1.588-3.849-1.587-5.946.003-6.556 5.338-11.891 11.893-11.891 3.181.001 6.167 1.24 8.413 3.488 2.245 2.248 3.481 5.236 3.48 8.414-.003 6.557-5.338 11.892-11.893 11.892-1.99-.001-3.951-.5-5.688-1.448l-6.305 1.654zm6.597-3.807c1.676.995 3.276 1.591 5.392 1.592 5.448 0 9.886-4.434 9.889-9.885.002-5.462-4.415-9.89-9.881-9.892-5.452 0-9.887 4.434-9.889 9.884-.001 2.225.651 3.891 1.746 5.634l-.999 3.648 3.742-.981zm11.387-5.464c-.074-.124-.272-.198-.57-.347-.297-.149-1.758-.868-2.031-.967-.272-.099-.47-.149-.669.149-.198.297-.768.967-.941 1.165-.173.198-.347.223-.644.074-.297-.149-1.255-.462-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.297-.347.446-.521.151-.172.2-.296.3-.495.099-.198.05-.372-.025-.521-.075-.148-.669-1.611-.916-2.206-.242-.579-.487-.501-.669-.51l-.57-.01c-.198 0-.52.074-.792.372s-1.04 1.016-1.04 2.479 1.065 2.876 1.213 3.074c.149.198 2.095 3.2 5.076 4.487.709.306 1.263.489 1.694.626.712.226 1.36.194 1.872.118.571-.085 1.758-.719 2.006-1.413.248-.695.248-1.29.173-1.414z"/>
+                        </svg>
+                        Contato
+                    </button>
+                    <a href="html/planos.html" class="cta-btn cta-btn-precos">
+                        <svg xmlns="http://www.w3.org/2000/svg" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round">
+                            <text x="2" y="18" font-family="Arial, sans-serif" font-size="16" font-weight="bold" fill="currentColor" stroke="none">R$</text>
+                        </svg>
+                        Preços
+                    </a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Full Screen Phrase Image -->
+    <section class="fullscreen-section phrase-section">
+        <canvas id="phraseGalaxyCanvas" class="phrase-galaxy-canvas"></canvas>
+        <img src="assets/images/frase%20.png" alt="Frase" class="phrase-image">
+    </section>
+
+    <!-- Future Section with S-Line Timeline -->
+    <section class="future-section">
+        <h2 class="future-title">O futuro da sua loja está aqui</h2>
+        
+        <div class="timeline-container">
+            <div class="cards-wrapper">
+                <div class="timeline-card card-left">
+                    <div class="card-content">
+                        <div class="card-icon">🎨</div>
+                        <h3>Design Profissional</h3>
+                        <p>Sua loja com visual moderno e atraente que converte visitantes em clientes</p>
+                    </div>
+                </div>
+
+                <div class="timeline-card card-right">
+                    <div class="card-content">
+                        <div class="card-icon">🎯</div>
+                        <h3>Desenvolvimento Sob Medida</h3>
+                        <p>Sites criados do zero, pensados para o seu negócio e seus objetivos.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-card card-left">
+                    <div class="card-content">
+                        <div class="card-icon">⚡</div>
+                        <h3>Alta Performance</h3>
+                        <p>Páginas rápidas que melhoram a experiência e aumentam conversões.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-card card-right">
+                    <div class="card-content">
+                        <div class="card-icon">📱</div>
+                        <h3>Design Responsivo</h3>
+                        <p>Seu site perfeito em celular, tablet e computador.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-card card-left">
+                    <div class="card-content">
+                        <div class="card-icon">🎯</div>
+                        <h3>Foco em Conversão</h3>
+                        <p>Estrutura estratégica para transformar visitas em vendas.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-card card-right">
+                    <div class="card-content">
+                        <div class="card-icon">🔍</div>
+                        <h3>SEO Inteligente</h3>
+                        <p>Seu site preparado para aparecer no Google e atrair clientes.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-card card-left">
+                    <div class="card-content">
+                        <div class="card-icon">👥</div>
+                        <h3>Experiência do Usuário</h3>
+                        <p>Navegação simples, intuitiva e agradável para quem acessa.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-card card-right">
+                    <div class="card-content">
+                        <div class="card-icon">🎨</div>
+                        <h3>Identidade Visual Forte</h3>
+                        <p>Design alinhado à sua marca para gerar autoridade e confiança.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-card card-left">
+                    <div class="card-content">
+                        <div class="card-icon">💻</div>
+                        <h3>Tecnologia Moderna</h3>
+                        <p>Utilizamos ferramentas atuais para sites seguros e escaláveis.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-card card-right">
+                    <div class="card-content">
+                        <div class="card-icon">⏱️</div>
+                        <h3>Carregamento Rápido</h3>
+                        <p>Menos espera, mais retenção e melhores resultados.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-card card-left">
+                    <div class="card-content">
+                        <div class="card-icon">🏗️</div>
+                        <h3>Estrutura Profissional</h3>
+                        <p>Organização pensada para comunicar valor e credibilidade.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-card card-right">
+                    <div class="card-content">
+                        <div class="card-icon">💰</div>
+                        <h3>Sites que Vendem</h3>
+                        <p>Não é só visual, é estratégia aplicada ao negócio.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-card card-left">
+                    <div class="card-content">
+                        <div class="card-icon">🔧</div>
+                        <h3>Manutenção e Suporte</h3>
+                        <p>Acompanhamento contínuo para manter tudo funcionando.</p>
+                    </div>
+                </div>
+
+                <div class="timeline-card card-right">
+                    <div class="card-content">
+                        <div class="card-icon">📈</div>
+                        <h3>Pronto para Crescer</h3>
+                        <p>Sites preparados para evoluir junto com sua empresa.</p>
+                    </div>
+                </div>
+            </div>
+
+            <svg class="s-line" viewBox="-800 0 1600 4200" preserveAspectRatio="none">
+                <defs>
+            </svg>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="sobre" class="about-shymphony-section">
+        <div class="about-shymphony-container">
+            <h2 class="about-shymphony-title">Construindo o <span class="about-shymphony-highlight">Futuro Digital</span></h2>
+            <div class="about-shymphony-content">
+                <div class="about-shymphony-text-wrapper">
+                    <h3 class="about-shymphony-subtitle">Quem Somos</h3>
+                    <p class="about-shymphony-text">A ShymphonyCraft é uma empresa especializada na criação de experiências digitais que unem design, tecnologia e estratégia, indo muito além de sites bonitos. Desenvolvemos soluções focadas em performance, identidade visual e conversão, com processos bem definidos, tecnologias modernas e atenção total aos detalhes. Nosso objetivo é transformar ideias em produtos digitais de alto valor, fortalecendo marcas, construindo parcerias e gerando resultados reais para cada cliente.</p>
+                </div>
+                <div class="about-shymphony-video-wrap">
+                    <video class="about-shymphony-video" src="assets/images/11274330-uhd_3840_2160_25fps.mp4" autoplay muted loop playsinline loading="lazy"></video>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Technologies Section -->
+    <section class="technologies-section">
+        <div class="tech-container">
+            <h2 class="tech-title">Desenvolvimento Web Profissional</h2>
+            <p class="tech-subtitle">Criamos sites modernos, rápidos e pensados para gerar resultados reais.</p>
+            
+            <div class="tech-grid">
+                <div class="tech-card">
+                    <img src="assets/images/html-removebg-preview (1).png" alt="HTML" class="tech-card-image">
+                    <h3>HTML</h3>
+                </div>
+                <div class="tech-card">
+                    <img src="assets/images/css-removebg-preview.png" alt="CSS" class="tech-card-image">
+                    <h3>CSS</h3>
+                </div>
+                <div class="tech-card">
+                    <img src="assets/images/javascript.png" alt="JavaScript" class="tech-card-image">
+                    <h3>JAVASCRIPT</h3>
+                </div>
+                <div class="tech-card">
+                    <img src="assets/images/figma.png" alt="Figma" class="tech-card-image">
+                    <h3>FIGMA</h3>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Testimonials Section -->
+    <section class="testimonials-section">
+        <div class="section-container">
+            <h2 class="testimonials-title">Avaliação dos clientes ShymphonyCraft</h2>
+            <div class="testimonials-grid">
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <h3 class="testimonial-name">Mariana Lopes</h3>
+                    <p class="testimonial-text">"Entrega rápida, visual impecável e foco total em conversão. Nosso site ficou moderno e vende muito mais."</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <h3 class="testimonial-name">Rafael Mendes</h3>
+                    <p class="testimonial-text">"Equipe extremamente profissional, processo organizado e resultado acima do esperado."</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <h3 class="testimonial-name">Camila Rocha</h3>
+                    <p class="testimonial-text">"Design de alto nível e performance incrível. Recomendo para quem quer um site que gera resultados."</p>
+                </div>
+                <div class="testimonial-card">
+                    <div class="testimonial-stars">★★★★★</div>
+                    <h3 class="testimonial-name">Lucas Ferreira</h3>
+                    <p class="testimonial-text">"Atendimento impecável e atenção aos detalhes. A identidade visual ficou perfeita para a marca."</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="footer">
+        <p>&copy; <span class="js-current-year">2026</span> SymphonyCraft Development. Todos os direitos reservados.</p>
+    </footer>
+    <script src="assets/js/script.js" defer></script>
+    <script src="assets/js/whatsapp-planos.js" defer></script>
+</body>
+</html>
